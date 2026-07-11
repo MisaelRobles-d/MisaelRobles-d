@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MisaelRobles-d/MisaelRobles-d/main/WhatsApp%20Image%202026-07-10%20at%2011.20.27%20PM.jpeg" width="100%">
+</p>
 
-<!--
-**MisaelRobles-d/MisaelRobles-d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hola, soy Misael Robles</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Ingeniería de Software con Inteligencia Artificial
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+💻 Python • Java •
+
+## 🚀 Tecnologías
+
+- Python
+- Java
+
+## 📚 Actualmente
+
+- Estudiando Ingeniería de Software con IA
+- Aprendiendo desarrollo web y bases de datos 
+- Creando proyectos en GitHub
+
+## 📫 GitHub
+
+*Usuario:* MisaelRobles-d
